@@ -1,196 +1,47 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-    <meta name="color-scheme" content="light dark"/>
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"/>
-    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"/>
-    <!--1uha8ag-->
-    <!--[0-->
-    <script type="module">
-    await document.fonts.ready;
-    const drawing = document.querySelector("svg[data-history]");
-    if (!document.hidden&&drawing?.getBoundingClientRect().height) {
-        document.cookie = drawing.dataset.history;
-    }
-    </script>
-    <!---->
-    <!--]-->
-    <!---->
-    <title>celine.wang</title>
-    <style>
-    @font-face {
-        font-family: Archivo;
-        font-style: normal;
-        font-weight: 500;
-        font-display: swap;
-        src: url(data:font/woff2;base64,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) format("woff2")
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    html {
-        --page-background: white;
-        background-color: var(--page-background);
-        color:#000
-    }
-
-    @media (prefers-color-scheme: dark) {
-        html {
-            --page-background: black;
-            color:#fff
-        }
-    }
-
-    body {
-        background-color: inherit;
-        margin:0
-    }
-
-    main.svelte-1uha8ag {
-        box-sizing: border-box;
-        min-height: 100vh;
-        padding-block: max(env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px));
-        padding-inline: max(1rem, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
-        place-items: center;
-        display: grid;
-        overflow:clip
-    }
-
-    @supports (height: 100dvh) {
-        main.svelte-1uha8ag {
-            min-height:100dvh
-        }
-    }
-
-    h1.svelte-1uha8ag {
-        font: 500 clamp(1rem, min(5.4vw, 105vw / var(--length)), 1.25rem) / 1.1 "Archivo", sans-serif;
-        letter-spacing: -.035em;
-        text-align: center;
-        text-wrap: balance;
-        overflow-wrap: anywhere;
-        margin: 0;
-        position:relative
-    }
-
-    .target.svelte-1uha8ag {
-        white-space: nowrap;
-        display:inline-block
-    }
-
-    svg.svelte-1uha8ag {
-        pointer-events: none;
-        -webkit-user-select: none;
-        user-select: none;
-        width: 14em;
-        height: clamp(0px, 8em - 400%, 3em);
-        margin-inline-start: -.109em;
-        display: none;
-        position: absolute;
-        overflow: visible;
-        translate:-50% -100%
-    }
-
-    @media (prefers-reduced-motion: no-preference) {
-        svg.svelte-1uha8ag {
-            display: inline-block
-        }
-    }
-    </style>
-    <link href="./_app/immutable/assets/2.b_Az5Kli.css" rel="stylesheet" disabled media="(max-width: 0)">
+    <title>Celine Wang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-    <div style="display: contents">
-        <!--[-->
-        <!--[-->
-        <!--[0-->
-        <!--[-->
-        <!--[-->
-        <!--[-1-->
-        <!--[-->
-        <main class="svelte-1uha8ag">
-            <h1 aria-label="celine.wang" class="svelte-1uha8ag" style="--length: 11;">
-                <!--[0-->
-                celine
-                <span class="target svelte-1uha8ag">
-                    <span class="dot">.</span>
-                    <svg data-history="domain-sketch-history=76.41.2.73.19; Max-Age=2592000; Path=/; SameSite=Lax" aria-hidden="true" viewBox="-364 -156 728 156" fill="var(--page-background)" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" class="svelte-1uha8ag">
-                        <!---->
-                        <g opacity="0">
-                            <animate attributeName="opacity" dur="6.68s" calcMode="spline" keyTimes="0;0.05389;0.92216;1" keySplines=".3333 0 .6667 1;.3333 0 .6667 1;.3333 0 .6667 1" values="0;1;1;0"/>
-                            <g>
-                                <animateTransform attributeName="transform" type="translate" dur="6.68s" values="-276 -110;-270.5 -110.5;-265.5 -110.5;-260 -109.5;-255 -109;-249.5 -108;-244 -107.5;-239 -107.5;-233.5 -108;-228.5 -109;-223 -111;-218 -113.5;-212.5 -116;-207.5 -118;-202 -119.5;-197 -120;-192 -119.5;-186.5 -118;-181.5 -116;-176.5 -114;-171.5 -113;-166.5 -113;-161.5 -114;-156.5 -116;-151.5 -117.5;-147 -118.5;-142 -118;-137.5 -116;-133 -112.5;-128 -109;-123.5 -106;-119 -104;-114.5 -104;-110.5 -104.5;-106 -105;-102 -105;-98 -102.5;-93.5 -99.5;-89.5 -96;-86 -92.5;-82 -90.5;-78.5 -88.5;-74.5 -87;-71 -85.5;-67.5 -83.5;-64.5 -81.5;-61 -79.5;-58 -77.5;-55 -75.5;-52 -73.5;-49 -71;-46.5 -69;-43.5 -67.5;-41 -65.5;-38.5 -64;-36 -62.5;-33.5 -61;-31 -60;-29 -59;-26.5 -58;-24.5 -57;-22.5 -56;-20.5 -54;-18.5 -52;-16.5 -49;-15 -46.5;-13.5 -43.5;-12 -41.5;-10.5 -40;-9 -39;-7.5 -38.5;-6.5 -38;-5.5 -37.5;-4.5 -37;-3.5 -35.5;-2.5 -33;-2 -31;-1.5 -28.5;-1 -27;-0.5 -26;0 -25.5;0 -25;0 -25;0 -25.5;0 -26.5;0 -28;0 -31;0 -34;0 -37;0 -39.5;0.5 -42;0.5 -43.5;1 -46.5;2 -51;3 -56.5;4 -62.5;5.5 -68;7 -72;9 -74;11.5 -74.5;14 -75;17 -75.5;20 -77;23.5 -80.5;26.5 -84.5;30 -89;33.5 -92.5;36.5 -94.5;40 -95.5;43.5 -95;47 -94;50 -93;53.5 -93;57 -94.5;60.5 -96.5;64 -99;67.5 -101.5;71 -104;75 -105.5;78.5 -106;82 -105.5;85.5 -104;89.5 -102.5;93 -101;97 -100;100.5 -99;104.5 -99;108 -99.5;112 -101;116 -102.5;119.5 -104;123.5 -105.5;127.5 -107;131.5 -107.5;135.5 -108;139.5 -107.5;143.5 -106.5;147.5 -105.5;151.5 -104;155.5 -102.5;159.5 -102;164 -102;168 -102.5;172 -104;176.5 -106;180.5 -108.5;185 -110.5;189 -112;193.5 -112.5;197.5 -112;202 -110.5;206.5 -109;210.5 -107.5;215 -107.5;219.5 -108.5;224 -110.5;228.5 -113.5;233 -116.5;237.5 -118.5;242 -118.5;246.5 -117.5;251 -116;255.5 -114.5;260.5 -114;265 -115;269.5 -118;274.5 -121;279 -124"/>
-                                <g transform="rotate(6)">
-                                    <animateTransform attributeName="transform" type="rotate" begin="2.32s" dur="2.96s" values="6;5.5;4.5;3;1;-1.5;-3.5;-6.5;-8.5;-11;-13;-14.5;-15.5;-16;-16;-16;-16;-16;-15;-12;-7.5;-3;2;7;10;12;12.5;10.5;7.5;4;0.5;-3;-6.5;-9.5;-12;-13.5;-14.5;-15;-15;-15;-15;-15;-15;-15;-15;-15;-15;-15;-15;-15;-14.5;-14.5;-14;-13;-12.5;-11.5;-10.5;-9.5;-8.5;-7.5;-6;-5;-4;-3;-1.5;-0.5;0.5;1.5;2.5;3.5;4;5;5.5;5.5;6"/>
-                                    <g transform="translate(-58 0)">
-                                        <g>
-                                            <animateTransform attributeName="transform" type="rotate" dur="6.68s" values="3;1;-1;-3;-4;-5;-5;-4;-2.5;-0.5;2;3.5;5;5;4;2;-0.5;-3;-4.5;-5;-3.5;-1.5;1.5;4;5;4.5;2;-1;-3.5;-5;-4.5;-2;1;4;5;4;1.5;-1;-2.5;-2.5;-1.5;-0.5;0;0.5;0.5;0.5;0.5;0;0;-0.5;-0.5;-0.5;-0.5;0;0;0.5;0.5;0.5;0.5;0.5;-0.5;-1.5;-3.5;-5.5;-7;-8.5;-9;-8.5;-7.5;-6;-4.5;-3.5;-3;-3.5;-4.5;-6.5;-8.5;-10;-10.5;-10;-8.5;-5.5;-2;1;4;5;4.5;2.5;-0.5;-3;-5;-4.5;-3;0;3;5;4.5;2.5;-0.5;-3.5;-5;-4.5;-2.5;0.5;3.5;5;4.5;2.5;-0.5;-3;-4.5;-5;-3.5;-1;1.5;3.5;5;5;3.5;2;-0.5;-2.5;-4;-5;-5;-4;-2;-0.5;1.5;3.5;4.5;5;4.5;3.5;2;0;-2;-3.5;-4.5;-5;-4.5;-3;-1;1.5;3.5;5;5;4;1.5;-1;-3.5;-5;-5;-3;-0.5;2.5;4.5;5;3.5;1;-2.5;-4.5;-5;-3.5;-0.5;2.5;4.5;5"/>
-                                            <g>
-                                                <animateTransform attributeName="transform" type="scale" begin="2.32s" dur="1.08s" values="1 1;1 1.01;1 1.03;1 1.06;1 1.11;1 1.16;1 1.21;1 1.27;1 1.32;1 1.37;1 1.42;1 1.45;1 1.47;1 1.48;1 1.48;1 1.48;1 1.48;1 1.48;1 1.47;1 1.43;1 1.38;1 1.31;1 1.24;1 1.17;1 1.1;1 1.05;1 1.01;1 1"/>
-                                                <path d="M0 -3L-27 -14L-21 -4L-29 1Q-8 9 3 5"/>
-                                            </g>
-                                        </g>
-                                    </g>
-                                    <g transform="translate(-38 15)">
-                                        <g>
-                                            <animateTransform attributeName="transform" type="rotate" begin="2.32s" dur="1.08s" values="0;-1.5;-5.5;-11.5;-19.5;-28.5;-38;-48;-57.5;-66.5;-74.5;-80.5;-84.5;-86;-86;-86;-86;-86;-83.5;-77;-67.5;-55.5;-43;-30.5;-18.5;-9;-2.5;0"/>
-                                            <path d="M-3 0L-10 5M4 0L-3 6" fill="none"/>
-                                        </g>
-                                    </g>
-                                    <g transform="translate(-13 0)">
-                                        <g>
-                                            <animateTransform attributeName="transform" type="rotate" begin="3.24s" dur="0.32s" values="0;-11.5;-23;-23;-23;-23;-17;-6;0"/>
-                                            <path d="M0 -6L10.8 -0.8L0 0Z"/>
-                                        </g>
-                                    </g>
-                                    <path d="M-69 -4C-56 -5 -44 -20 -29 -19Q-12 -19 -11 -3Q-13 16 -35 17Q-60 18 -69 -4Z"/>
-                                    <circle cx="-21" cy="-8" r="2" fill="currentColor" stroke="none"/>
-                                    <g transform="translate(-37 -3)">
-                                        <g>
-                                            <animateTransform attributeName="transform" type="rotate" dur="6.68s" values="17;29.5;40.5;47.5;50;47;39;27;13;0;-10.5;-15.5;-14;-5.5;8;24.5;39;48.5;49;40.5;25;6.5;-9;-16;-11.5;3;22.5;40.5;49.5;46;31;10.5;-7.5;-16;-10.5;4.5;21.5;31.5;30.5;21.5;10.5;2.5;-1.5;-2;-1;0;2;3.5;4.5;5;4.5;3;1.5;0;-1;-1.5;-1.5;-0.5;0.5;3.5;9;17.5;27;35;40;40;34;24.5;13.5;4.5;-1;-1.5;3;12.5;25.5;40;52.5;60;61;54;40.5;22.5;4;-10;-15.5;-11;2.5;21;38.5;49;48;36.5;17.5;-2;-14.5;-14.5;-2;18;37.5;49;47.5;34;13.5;-5;-15.5;-13;0;19;37.5;48.5;49;39.5;23;5.5;-8.5;-15.5;-14;-5;9;24.5;38;47;50;46.5;38;26;12.5;0;-9.5;-15;-15.5;-11;-2;10;23;35.5;44.5;49.5;49;42.5;31.5;17.5;3;-9;-15.5;-14.5;-6;8.5;25.5;40.5;49;48;37.5;20;1;-12.5;-15.5;-7;11;31;46;49.5;40.5;21.5;1;-13;-15;-4.5"/>
-                                            <g>
-                                                <animateTransform attributeName="transform" type="scale" dur="6.68s" values="0.75 1;0.77 1;0.82 1;0.91 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;0.92 1;0.82 1;0.76 1;0.76 1;0.81 1;0.92 1;1 1;1 1;1 1;1 1;1 1;1 1;0.88 1;0.77 1;0.75 1;0.82 1;0.96 1;1 1;1 1;1 1;1 1;1 1;0.87 1;0.79 1;0.8 1;0.89 1;1 1;1 1;1 1;1 1;1 1;1 1;0.99 1;0.98 1;0.98 1;0.98 1;0.99 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;0.99 1;0.98 1;0.97 1;0.96 1;0.94 1;0.94 1;0.96 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;0.97 1;0.87 1;0.79 1;0.75 1;0.76 1;0.81 1;0.9 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;0.87 1;0.78 1;0.75 1;0.81 1;0.93 1;1 1;1 1;1 1;1 1;1 1;0.92 1;0.8 1;0.75 1;0.8 1;0.94 1;1 1;1 1;1 1;1 1;1 1;0.9 1;0.79 1;0.75 1;0.8 1;0.92 1;1 1;1 1;1 1;1 1;1 1;1 1;0.92 1;0.81 1;0.76 1;0.76 1;0.81 1;0.9 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;0.96 1;0.87 1;0.8 1;0.76 1;0.75 1;0.79 1;0.86 1;0.96 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;0.93 1;0.82 1;0.76 1;0.76 1;0.83 1;0.94 1;1 1;1 1;1 1;1 1;1 1;0.96 1;0.83 1;0.75 1;0.77 1;0.88 1;1 1;1 1;1 1;1 1;1 1;0.95 1;0.81 1"/>
-                                                <path d="M0 7C-14 10 -33 -1 -43 -20Q-16 -19 -1 -6Q6 0 0 7Z"/>
-                                                <path d="M-25 -10Q-16 -5 -7 -4" fill="none" stroke-width="1.65"/>
-                                            </g>
-                                        </g>
-                                    </g>
-                                </g>
-                                <g opacity="0">
-                                    <set attributeName="opacity" to="1" begin="0s" dur="3.28s"/>
-                                    <rect x="-2.9" y="-3" width="5.8" height="6" fill="currentColor" stroke="none"/>
-                                </g>
-                            </g>
-                        </g>
-                        <g opacity="0">
-                            <set attributeName="opacity" to="1" begin="0s" dur="3.68s"/>
-                            <rect x="-5.5" y="34" width="11" height="21" stroke="none"/>
-                            <g opacity="0">
-                                <set attributeName="opacity" to="1" begin="3.28s" dur="0.4s"/>
-                                <g transform="translate(0 -25)">
-                                    <animateTransform attributeName="transform" type="translate" begin="3.28s" dur="0.4s" values="0 -25;0 -24.5;0 -23;0 -20.5;0 -17.5;0 -13;0 -7.5;0 -1.5;0 6;0 14;0 23.5;0 33.5;0 44.5;0 42.5;0 41;0 40;0 39.5;0 40;0 41;0 42.5;0 44.5"/>
-                                    <rect x="-2.9" y="-3" width="5.8" height="6" fill="currentColor" stroke="none"/>
-                                </g>
-                            </g>
-                        </g>
-                        <!---->
-                    </svg>
-                </span>
-                <!---->
-                wang<!--]-->
-            </h1>
-        </main>
-        <!--]-->
-        <!--]-->
-        <!--]-->
-        <!---->
-        <!--]-->
-        <!--]-->
-        <!--]-->
-        <!---->
-        <!--[-1-->
-        <!--]-->
-        <!--]-->
-    </div>
-    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"7d2b28ce09fe44b7812fbaebbe35ed32","r":1,"spa":2}' crossorigin="anonymous"></script>
+
+    <header class="site-header">
+
+        <a class="site-name" href="index.html" aria-label="Home">
+            celine.wang
+        </a>
+    
+        <nav class="navigation">
+            <a href="about.html">about</a>
+            <a href="projects.html">projects</a>
+            <a href="experience.html">experience</a>
+        </nav>
+    
+    </header>
+
+    <main class="main-content">
+
+        <section class="intro">
+            <h1>Celine Wang</h1>
+            <h3>Engineer, maker, and side project enthusiast.
+            </h3>
+            <p>I enjoy figuring out how things work, making things work better, and building new things that matter.
+               I'm currently a manufacturing engineer at Boston Scientific,
+               working to deliver life-saving cardiac devices while making the processes 
+               behind them better and the lives of the people who build them easier. </p>
+        <p> Thanks for stopping by! </p>
+        </section>
+
+    </main>
+
 </body>
 </html>
